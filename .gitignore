@@ -1,0 +1,10 @@
+# Obsidian local state (per-machine UI layout and local file paths)
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache
+**/.trash/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
