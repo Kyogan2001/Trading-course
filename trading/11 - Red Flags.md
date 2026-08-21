@@ -54,4 +54,4 @@ Recent large-scale examples in this space: the Ezubao P2P fraud in China, and Gu
 
 Anyone with a real edge scales it with their own capital. They don't need your ₹5,000 subscription.
 
-Back to [[00 - Start Here]]
+Next: [[12 - Quant Trading]] · Back to [[00 - Start Here]]

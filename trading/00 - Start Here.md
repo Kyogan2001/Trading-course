@@ -19,6 +19,7 @@ Trading is not investing. Investing is buying a share of a business and waiting 
 9. [[09 - Your First 90 Days]] — a concrete plan that risks nothing
 10. [[10 - Glossary]] — lookup
 11. [[11 - Red Flags]] — spotting the scams
+12. [[12 - Quant Trading]] — rules instead of feelings: the maths, the code, the tools
 
 ## Three rules to absorb before anything else
 
